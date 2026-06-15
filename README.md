@@ -1,0 +1,1 @@
+# loop-star-pattern
